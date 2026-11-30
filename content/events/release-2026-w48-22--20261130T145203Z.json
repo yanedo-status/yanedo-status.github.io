@@ -1,0 +1,9 @@
+{
+ "at": "2026-11-30T14:52:03Z",
+ "id": "release-2026-w48-22",
+ "kind": "release",
+ "schema": "yanedo-status-event/1",
+ "start": "2026-11-30T14:46:49Z",
+ "status": "completed",
+ "version": "2026-W48.22"
+}
